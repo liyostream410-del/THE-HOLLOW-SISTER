@@ -1,13 +1,14 @@
-{
-  "itemGroup.examplemod": "Example Mod Tab",
-  "block.examplemod.example_block": "Example Block",
-  "item.examplemod.example_item": "Example Item",
 
-  "examplemod.configuration.title": "Example Mod Configs",
-  "examplemod.configuration.section.examplemod.common.toml": "Example Mod Configs",
-  "examplemod.configuration.section.examplemod.common.toml.title": "Example Mod Configs",
-  "examplemod.configuration.items": "Item List",
-  "examplemod.configuration.logDirtBlock": "Log Dirt Block",
-  "examplemod.configuration.magicNumberIntroduction": "Magic Number Text",
-  "examplemod.configuration.magicNumber": "Magic Number"
+{
+  "itemGroup.thehollowsister": "The Hollow Sister",
+  "block.thehollowsister.example_block": "Example Block",
+  "item.thehollowsister.example_item": "Example Item",
+
+  "thehollowsister.configuration.title": "The Hollow Sister Configurations",
+  "thehollowsister.configuration.section.thehollowsister.common.toml": "The Hollow Sister Configurations",
+  "thehollowsister.configuration.section.thehollowsister.common.toml.title": "The Hollow Sister Configurations",
+  "thehollowsister.configuration.items": "Item List",
+  "thehollowsister.configuration.logDirtBlock": "Log Dirt Block",
+  "thehollowsister.configuration.magicNumberIntroduction": "Magic Number Text",
+  "thehollowsister.configuration.magicNumber": "Magic Number"
 }
